@@ -1,0 +1,25 @@
+columns:
+  respondent_name: Name
+  notes: Mode of Transportation
+  arrival_date: Date of Arrival
+  arrival_time: Time of Arrival
+  arrival_city: City of Origin
+  arrival_flight_no: Arrival Flight Number
+  departure_date: Date of Departure
+  departure_time: Time of Departure
+  departure_city: Destination City
+  departure_flight_no: Departure Flight Number
+
+airports:
+  LHE: Asia/Karachi
+  ISB: Asia/Karachi
+  BRU: Europe/Brussels
+
+default_tz: Asia/Karachi
+
+# Timed arrival events last this long after landing.
+flight_duration: 1h
+
+# Departure events start this long before the flight (travel-to-airport buffer)
+# and end at the scheduled departure time.
+departure_travel_time: 3h

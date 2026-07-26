@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guest-arrivals"
+version = "0.1.0"
+description = "Generate iCal calendars from wedding guest arrival/departure CSV exports"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "icalendar>=6.0.0",
+    "pandas>=2.2.0",
+    "python-dateutil>=2.9.0",
+    "PyYAML>=6.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+build-ics = "guest_arrivals.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
