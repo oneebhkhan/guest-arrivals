@@ -60,7 +60,7 @@ def test_live_csv_qr620_sept27_group():
         if g.flight_no == "QR620" and g.flight_date == date(2026, 9, 27)
     ]
     assert len(target) == 1
-    assert target[0].headcount == 4  # Aman, Faiza, Hafsa, Najma
+    assert target[0].headcount == 4
     assert "John Smith" in target[0].names
 
 
